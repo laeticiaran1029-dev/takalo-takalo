@@ -1,0 +1,54 @@
+/* Styles personnalisés */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+footer {
+    background: #f8f9fa;
+    padding: 20px 0;
+    margin-top: auto;
+}
+
+.objet-card {
+    transition: transform 0.2s;
+}
+
+.objet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.badge-disponible {
+    background: #28a745;
+}
+
+.badge-en-echange {
+    background: #ffc107;
+}
+
+.badge-echange {
+    background: #6c757d;
+}
+/* Effet de survol sur les cartes d'objets */
+.objet-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.objet-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+
+/* Sidebar Admin fixe */
+.bg-dark.text-white {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
